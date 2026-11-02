@@ -26,5 +26,22 @@
     "typecheck": "",
     "test": "",
     "build": ""
+  },
+  "base": "develop",
+  "merge_methods": {
+    "merge": true,
+    "squash": true,
+    "rebase": true
+  },
+  "layers": {
+    "merge": false,
+    "review": false,
+    "qa": false,
+    "worktrees": false,
+    "decisions": false,
+    "templates": false,
+    "ci": false,
+    "githooks": false,
+    "docs": false
   }
 }
