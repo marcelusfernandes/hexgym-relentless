@@ -32,7 +32,7 @@ O fork segue o Git Flow da seção 9.1 de `docs/superpowers/specs/2026-10-31-hex
   `gh pr merge <PR> -R lipedesign/openGym --squash`, feito pelo tech lead ou pelo Lipe. Depois da #3,
   quem faz o merge confere no próprio PR os checks obrigatórios (`tests-ok` e, com a #9,
   `hexgym-ok`), porque o `wait-ci.sh` aceita a última execução verde de qualquer workflow.
-- **Sem `merge:auto` por enquanto.** O relentless 1.4.9 em diante (este repositório roda o 1.4.11)
+- **Sem `merge:auto` por enquanto.** O relentless 1.4.10 em diante (este repositório roda o 1.4.11)
   lê o `allow_issue_override`: com ele em `true`, a etiqueta `merge:auto` ou `merge:human` numa
   issue vale mais que o `merge.default`; com ele em `false`, vale o `merge.default`. Aqui ele está
   ligado (`.relentless/config.json`, `merge.allow_issue_override: true`), com `merge.default` em
