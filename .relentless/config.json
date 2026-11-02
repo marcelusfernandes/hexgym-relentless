@@ -1,11 +1,11 @@
 {
   "decider": {
-    "name": "Lipe",
-    "github": "lipedesign"
+    "name": "Marcelus",
+    "github": "marcelusfernandes"
   },
   "workers": {
     "default": {
-      "github": "lipedesign"
+      "github": "marcelusfernandes"
     }
   },
   "merge": {

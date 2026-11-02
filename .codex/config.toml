@@ -1,0 +1,9 @@
+# Relentless Codex pin (no native per-project plugin lockfile on 0.165.x).
+# After bumping the plugin, re-run bootstrap --upgrade or edit ref= below.
+[marketplaces.relentless]
+source_type = "git"
+source = "https://github.com/marcelusfernandes/relentless"
+ref = "v1.4.11"
+
+[plugins."relentless@relentless"]
+enabled = true
