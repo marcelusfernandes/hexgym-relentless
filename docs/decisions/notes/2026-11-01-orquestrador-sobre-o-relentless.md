@@ -9,11 +9,12 @@
 
 A Tarefa 1 do plano da fase 0 criava um orquestrador próprio: dois agentes (`hexgym-implementador` e
 `hexgym-revisor`), um quadro que movia os cartões do Project 6 e duas etiquetas de espera
-(`decisão do founder` e `bloqueado`). Com o relentless 1.4.8 ativado neste projeto (nota
-`2026-11-01-relentless-no-git-flow.md`), boa parte disso já existe: os papéis (implementador, QA,
-revisor isolado, planner, documenter), as etiquetas `state:*` e `human:*`, o pedido de decisão com o
-`/decide` e os portões do merge. Esta nota diz o que o HexGym usa do relentless, o que fica nosso e
-por quê. O plano da fase 0 e a seção 9.1 da especificação mudam junto com ela.
+(`decisão do founder` e `bloqueado`). Com o relentless no lean core em `main` (`191463b`, PR #28 do
+Relentless) ativado neste projeto (nota `2026-11-01-relentless-no-git-flow.md`), boa parte disso já
+existe: os papéis (implementador, QA, revisor isolado, planner, documenter), as etiquetas `state:*` e
+`human:*`, o pedido de decisão com o `/decide` e os portões do merge. Esta nota diz o que o HexGym usa
+do relentless, o que fica nosso e por quê; a política do HexGym descrita aqui continua valendo. O
+plano da fase 0 e a seção 9.1 da especificação mudam junto com ela.
 
 ## Decisão
 
@@ -238,8 +239,9 @@ por quê. O plano da fase 0 e a seção 9.1 da especificação mudam junto com e
   Nos merges dela, um check vermelho com a causa no código segue o mesmo caminho, e no PR de volta
   para `develop` só esse merge se refaz, porque a versão já saiu. O que pode pedir uma decisão no
   fechamento roda antes de fechar a issue da versão, e um pedido depois disso sai com ela reaberta.
-- Os nomes e as opções desta nota são os do relentless 1.4.8. Depois de atualizar o plugin, reler o
-  `agents/orchestrator.md` e os scripts que a skill chama.
+- Os nomes e as opções desta nota são os do relentless no lean core em `main` (`191463b`, PR #28 do
+  Relentless); a política do HexGym descrita aqui continua valendo. Depois de atualizar o plugin,
+  reler o `agents/orchestrator.md` e os scripts que a skill chama.
 
 ## Evidência
 
