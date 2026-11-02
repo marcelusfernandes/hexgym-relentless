@@ -31,7 +31,7 @@ This repo uses the **Relentless** agent plugin. Do **not** vendor plugin `agents
 CI workflow: `.github/workflows/relentless-ci.yml` (owned by Relentless; other workflows untouched).
 
 ## Harness
-Configured for: **claude**
+Configured for: **both**
 - Claude: `claude plugin install relentless@relentless --scope project -y`
 - Codex 0.165.x: user-level `codex plugin add relentless@relentless` (no project scope)
 
