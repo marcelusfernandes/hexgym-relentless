@@ -3,7 +3,7 @@
 [marketplaces.relentless]
 source_type = "git"
 source = "https://github.com/marcelusfernandes/relentless"
-ref = "v1.4.11"
+ref = "a16fe1ca142e7ac41fb32cce5b2176d06b8f6d55"
 
 [plugins."relentless@relentless"]
 enabled = true
