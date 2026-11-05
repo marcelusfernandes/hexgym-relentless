@@ -5,7 +5,7 @@
 
 ## Contexto
 
-O HexGym passa a usar o relentless (1.4.8) como base do trabalho feito por agentes. O plugin fica
+O HexGym passa a usar o relentless (`main` @ `a16fe1c`, PR #29 do Relentless, camadas opcionais) como base do trabalho feito por agentes. O plugin fica
 ativado só neste projeto, em `.claude/settings.json`, que o git não vê.
 
 O relentless supõe um repositório com `main` como base:
