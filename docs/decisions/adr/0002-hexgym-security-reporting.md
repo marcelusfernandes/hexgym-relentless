@@ -1,6 +1,6 @@
 # ADR 0002 — Canal de reporte de vulnerabilidades do HexGym
 
-- **Status:** proposed
+- **Status:** accepted
 - **Date:** 2026-11-24 (America/Sao_Paulo)
 - **Issue:** #37
 - **Human gate:** required (`human:pending` → `/decide`)
@@ -87,7 +87,8 @@ classificar a falha.
   HexGym.
 
 ## Decision
-_(filled when accepted)_
+Decided 2026-11-24 (new decision): option 1. Decided on #37 via /decide.
+
 
 ## Consequences
 - Opção 1: criar a label `security` no repositório; reescrever a seção "Reporting a vulnerability"
