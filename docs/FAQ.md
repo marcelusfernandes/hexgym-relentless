@@ -1,5 +1,23 @@
 # FAQ
 
+**Contents**
+
+- [What does it cost?](#what-does-it-cost)
+- [Do I need my own server?](#do-i-need-my-own-server)
+- [Is there an iPhone app?](#is-there-an-iphone-app)
+- [Is it on Google Play?](#is-it-on-google-play)
+- [Where is my data?](#where-is-my-data)
+- [Does the app send anything anywhere?](#does-the-app-send-anything-anywhere)
+- [Was openGym written with AI?](#was-opengym-written-with-ai)
+- [Does the app itself use AI?](#does-the-app-itself-use-ai)
+- [My passkey sign-in doesn't work.](#my-passkey-sign-in-doesnt-work)
+- [Can I use a password instead of a passkey?](#can-i-use-a-password-instead-of-a-passkey)
+- [Can several people use one instance?](#can-several-people-use-one-instance)
+- [How do I update?](#how-do-i-update)
+- [I'm moving from another app. Can I bring my history?](#im-moving-from-another-app-can-i-bring-my-history)
+- [Can I reuse the exercise images in my own project?](#can-i-reuse-the-exercise-images-in-my-own-project)
+- [Where do I ask something that isn't here?](#where-do-i-ask-something-that-isnt-here)
+
 Short answers, with a link to the long one.
 
 ### What does it cost?
