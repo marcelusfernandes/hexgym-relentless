@@ -27,7 +27,7 @@ Two layers:
 Keep the bullet list below current when adding records.
 
 ### ADRs
-(none yet — bootstrap seeds the folders + templates)
+- [ADR 0001 — Self-hosting guide support levels](adr/0001-self-hosting-guide-support.md) — proposed
 
 ### Notes
 - [2026-11-01: o relentless no Git Flow do HexGym](notes/2026-11-01-relentless-no-git-flow.md)
