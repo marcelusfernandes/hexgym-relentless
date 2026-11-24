@@ -64,3 +64,5 @@ os dois divergem, valem as notas `docs/decisions/notes/2026-11-01-relentless-no-
   `orchestrator.md` do relentless: o estado é a etiqueta `state:*`, o quadro do Project só espelha,
   o critério de aceite é a Task do plano, e toda espera pelo founder é um pedido de decisão que ele
   responde com `/decide`. Nenhuma onda roda aqui antes de a Tarefa 1 entrar em `develop`.
+- A língua de cada tipo de documento está em `docs/README.md`, seção "Documentation language": o
+  que veio do openGym ou do relentless fica em inglês, o que é do HexGym fica em português.
