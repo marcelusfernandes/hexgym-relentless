@@ -53,6 +53,37 @@ Design notes for specific features, kept next to the code they describe:
 | [Combine routines](dev/COMBINE_ROUTINES.md) | Spec for running more than one routine in a session |
 | [Fatigue and sets](dev/FATIGUE_SETS_MODEL.md) | How hard sets feed the fatigue map and its recovery time per muscle |
 
+## Documentation language
+
+This repo is a fork of openGym (English) that HexGym extends with its own decision, design and
+research material (Portuguese). Each kind of document is written in exactly one language. This
+section codifies what is already the practice; it changes no document's language.
+
+**English.** These came from upstream openGym and sync with it, or the Relentless plugin writes
+them and its bootstrap rewrites them.
+
+| Kind | Where |
+|---|---|
+| User and hosting guides, and this index | `docs/*.md`, `docs/README.md` |
+| Project docs synced with upstream | `CONTRIBUTING.md`, `CLAUDE.md`, `docs/ARCHITECTURE.md`, `docs/diagrams/` |
+| Feature design notes | `docs/dev/*.md` |
+| Relentless-owned files | `docs/decisions/README.md`, the `TEMPLATE.md` files under `docs/decisions/` and `docs/status/`, `docs/relentless/*.example.md`, and the managed block at the top of `AGENTS.md` (between the `relentless:start` and `relentless:end` markers) |
+| Code, code comments and UI source strings | everywhere in the source; the English string is the i18n key |
+
+**Portuguese.** HexGym-owned decision, design and research material is written for the team and
+the founder who answers `/decide`; PR titles become the squash commit on `develop`.
+
+| Kind | Where |
+|---|---|
+| Decision notes | `docs/decisions/notes/` |
+| ADRs | `docs/decisions/adr/`: the body is Portuguese; the English headings that `new-adr.sh` scaffolds may be kept or translated |
+| Design specs and plans | `docs/superpowers/specs/`, `docs/superpowers/plans/` |
+| Research | `docs/research/` |
+| Brand | `docs/brand/` |
+| Pull request template | `.github/pull_request_template.md` |
+| The "## HexGym" section of `AGENTS.md` | below the managed block |
+| PR titles | see "Título do PR" in `docs/decisions/notes/2026-11-01-relentless-no-git-flow.md` |
+
 ## Still stuck?
 
 Ask on the [Discord](https://discord.gg/e62jY6fwVb) or in
