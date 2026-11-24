@@ -5,6 +5,7 @@ This guide takes you from "just cloned it" to "using it from my phone over the i
 
 **On this page**
 
+- [Support levels](#support-levels)
 1. [Run it locally](#1-run-it-locally-5-minutes) — five minutes, nothing else needed
 2. [The passkey requirement](#2-understand-the-passkey-requirement-important) — why your phone needs HTTPS
 3. [HTTPS on your own domain](#3-expose-it-over-https-on-your-own-domain) — Cloudflare Tunnel, Caddy, Traefik, nginx, Tailscale Serve
@@ -19,6 +20,21 @@ This guide takes you from "just cloned it" to "using it from my phone over the i
 
 HTTPS on a LAN without a public domain has [its own guide](SELF_HOSTING_HTTPS.md), and so do
 [a Mac at home with Tailscale](SELF_HOSTING_MAC.md) and [Kubernetes](SELF_HOSTING_KUBERNETES.md). Short answers to common questions are in the [FAQ](FAQ.md).
+
+## Support levels
+
+**Officially supported** means maintainers intend to keep the guide aligned with releases and
+address reported documentation problems as capacity permits. There is no response-time guarantee.
+**Best-effort** means maintainers may not regularly test or update the guide; fixes depend on
+available contributors.
+
+| Guide | Support level |
+| --- | --- |
+| [Default Docker Compose setup](SELF_HOSTING.md) | Officially supported |
+| [HTTPS at home](SELF_HOSTING_HTTPS.md) | Best-effort |
+| [Kubernetes](SELF_HOSTING_KUBERNETES.md) | Best-effort |
+| [Mac at home](SELF_HOSTING_MAC.md) | Best-effort |
+| [Nix](NIX.md) | Best-effort |
 
 ## 1. Run it locally (5 minutes)
 

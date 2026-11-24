@@ -1,10 +1,10 @@
 # ADR 0001 — Self-hosting guide support levels
 
-- **Status:** proposed
+- **Status:** accepted
 - **Date:** 2026-11-24 (America/Sao_Paulo)
 - **Issue:** #33
 - **Human gate:** required (`human:pending` → `/decide`)
-- **Decider:** _(filled when the human answers)_
+- **Decider:** Marcelus
 
 ## Context
 The default Docker Compose, HTTPS, Kubernetes, Mac and Nix guides do not state their maintenance commitments. Official support establishes a public expectation, so the maintainer must choose its scope and meaning.
@@ -33,10 +33,14 @@ The maintainer specifies each guide's level and any different definitions.
 - Reversal: A policy update can change levels, but may change users' expectations.
 
 ## Decision
-_(filled when accepted)_
+Decided 2026-11-24 (new decision): option 1. Option 1. One clearly supported path (Docker Compose) matches the capacity we actually have; HTTPS, Kubernetes, Mac and Nix are best-effort. We can promote a guide later once someone commits to maintaining it.
+
 
 ## Consequences
-To be determined after the decision.
+Maintainers intend to keep the default Docker Compose guide aligned with releases and address
+reported documentation problems as capacity permits, without a response-time guarantee. The other
+guides may not be regularly tested or updated; fixes depend on available contributors. A guide can
+be promoted when someone commits to maintaining it.
 
 ## Evidence
 The guides are `docs/SELF_HOSTING.md`, `docs/SELF_HOSTING_HTTPS.md`, `docs/SELF_HOSTING_KUBERNETES.md`, `docs/SELF_HOSTING_MAC.md`, and `docs/NIX.md`.
