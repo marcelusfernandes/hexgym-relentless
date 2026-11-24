@@ -4,6 +4,10 @@ openGym is a self-hosted app: you run the server, you hold the data. This file s
 versions get fixes, how to report something privately, and (the part most people actually
 need) what the app protects you from and what it doesn't.
 
+This copy is HexGym's policy. HexGym is a fork of [openGym](https://github.com/DuarteSantos8/openGym),
+so the In scope and Out of scope sections below describe the code HexGym inherits from openGym plus
+the code that exists only in HexGym.
+
 ## Supported versions
 
 Only the **latest release**. Releases are semver tags (`v1.0.0` → `v1.2.3`, see
@@ -18,28 +22,32 @@ git pull && docker compose pull && docker compose up -d
 
 ## Reporting a vulnerability
 
-Use GitHub's private vulnerability reporting:
-<https://github.com/DuarteSantos8/openGym/security/advisories/new>. The report is visible only to
-you and the maintainer, and it becomes the advisory thread where the fix is discussed and, once
-released, published.
+Open a private issue in this repository with the `security` label:
+<https://github.com/marcelusfernandes/hexgym-relentless/issues/new?labels=security>. The repository
+is private today, so the issue is visible only to its collaborators, and it becomes the thread where
+the fix is discussed. When the repository goes public, the channel moves to GitHub's private
+vulnerability reporting on this repository and this file swaps the link.
 
-If you can't use GitHub, ask for an e-mail address on the
-[Discord](https://discord.gg/e62jY6fwVb) without giving any details, and you'll get one back within
-a couple of days.
+HexGym triages first. Most of the code here is shared with openGym, so a flaw in it affects openGym
+too. If the problem is in shared code, the HexGym maintainer forwards it to openGym's private
+advisory channel (<https://github.com/DuarteSantos8/openGym/security/advisories/new>); you are
+welcome to report it there directly as well. If the problem is in code that exists only in HexGym
+(the native iOS app work, HexGym's own scripts under `scripts/hexgym`, the HexGym docs), it stays
+in HexGym.
 
 Please don't put a working exploit in a public issue if it can be used against other people's
-instances, and not in the Discord either, which is a public room. Everything else (a crash you can
-only trigger on your own box, a scanner warning) is fine as a normal issue.
+instances. Everything else (a crash you can only trigger on your own box, a scanner warning) is fine
+as a normal issue.
 
 Useful in a report: the version or commit, whether you're running the prebuilt images or a
 source build, your `RP_ID`/`ORIGIN` and what sits in front of the app, steps to reproduce, and
 what an attacker gets out of it.
 
-**On response times:** this is a hobby project maintained by one person alongside school. There
-is no SLA and no bounty. Expect days rather than hours, and longer during exam periods. If a
-week goes by with no reply, comment on the advisory thread. It's more likely to be a missed
-notification than a decision. If a report goes unfixed and you want to disclose publicly, say so
-in the thread; there's no objection, and no request to sit on it indefinitely.
+**On response times:** HexGym is a small project. There is no SLA and no bounty. Expect days
+rather than hours. If a week goes by with no reply, comment on the issue
+again; it's more likely to be a missed notification than a decision. If a report goes unfixed and
+you want to disclose publicly, say so in the issue; there's no objection, and no request to sit on
+it indefinitely.
 
 ## In scope
 
@@ -63,6 +71,8 @@ in the thread; there's no objection, and no request to sit on it indefinitely.
   widgets): getting the pairing token or a Coach API key out of the phone's secure storage
   (Android Keystore, iOS Keychain), another app or a web page reaching into openGym's data, or the
   APK's self-updater installing something that isn't a signed openGym release.
+- **HexGym-only code**: the native iOS app work and HexGym's own scripts under `scripts/hexgym`,
+  for the same classes of problem as above.
 
 ## Out of scope
 

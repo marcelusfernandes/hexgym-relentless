@@ -28,6 +28,7 @@ Keep the bullet list below current when adding records.
 
 ### ADRs
 - [ADR 0001 — Self-hosting guide support levels](adr/0001-self-hosting-guide-support.md) — accepted
+- [ADR 0002 — Canal de reporte de vulnerabilidades do HexGym](adr/0002-hexgym-security-reporting.md) — proposed
 
 ### Notes
 - [2026-11-01: o relentless no Git Flow do HexGym](notes/2026-11-01-relentless-no-git-flow.md)
