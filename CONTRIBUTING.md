@@ -114,7 +114,7 @@ should come as a GitHub pull request.
 | An idea you're not sure about yet | [Discussions → Ideas](https://github.com/DuarteSantos8/openGym/discussions/categories/ideas) |
 | A reproducible bug | [Issues](https://github.com/DuarteSantos8/openGym/issues) |
 | A change you've already built | [A pull request](https://github.com/DuarteSantos8/openGym/pulls) |
-| A security problem | [Private report](https://github.com/DuarteSantos8/openGym/security/advisories/new), see [SECURITY.md](SECURITY.md) |
+| A security problem | A [private issue with the `security` label](https://github.com/marcelusfernandes/hexgym-relentless/issues/new?labels=security), see [SECURITY.md](SECURITY.md) |
 
 An answered question in Discussions is worth more than the same answer in a chat log, because the
 next person searching "passkey login fails behind my reverse proxy" finds it. If a Discord answer
