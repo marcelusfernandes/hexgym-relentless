@@ -1,5 +1,16 @@
 # openGym on a Mac at home (Colima and Tailscale)
 
+**Contents**
+
+- [What you need](#what-you-need)
+- [1. Docker without Docker Desktop](#1-docker-without-docker-desktop)
+- [2. Get openGym](#2-get-opengym)
+- [3. Turn on HTTPS in Tailscale](#3-turn-on-https-in-tailscale)
+- [4. Point `.env` at that address](#4-point-env-at-that-address)
+- [5. Pair the phone](#5-pair-the-phone)
+- [6. Updating](#6-updating)
+- [Limits](#limits)
+
 A way to run openGym on a spare Mac, with no Docker Desktop, no domain and no reverse proxy.
 [Colima](https://github.com/abiosoft/colima) runs the containers, and
 [Tailscale Serve](https://tailscale.com/kb/1242/tailscale-serve) gives the server an `https://` address
