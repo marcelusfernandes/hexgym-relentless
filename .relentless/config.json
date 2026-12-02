@@ -24,7 +24,7 @@
     "install": "npm ci",
     "lint": "",
     "typecheck": "",
-    "test": "",
+    "test": "npm --prefix api ci && npm --prefix api test",
     "build": ""
   },
   "base": "develop",

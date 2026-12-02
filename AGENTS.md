@@ -26,7 +26,7 @@ This repo uses the **Relentless** agent plugin. Do **not** vendor plugin `agents
 | install | `npm ci` |
 | lint | `(none)` |
 | typecheck | `(none)` |
-| test | `ruby ios/ci/add-ui-tests.rb` |
+| test | `npm --prefix api ci && npm --prefix api test` |
 | build | `(none)` |
 
 ## Harness
