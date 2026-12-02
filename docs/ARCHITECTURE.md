@@ -1,5 +1,17 @@
 # How openGym fits together
 
+## Contents
+
+- [The big picture](#the-big-picture)
+- [The repository](#the-repository)
+- [Frontend](#frontend)
+- [Sync](#sync)
+- [Code that exists twice on purpose](#code-that-exists-twice-on-purpose)
+- [Server](#server)
+- [Exercise media](#exercise-media)
+- [Native extras (iPhone)](#native-extras-iphone)
+- [CI and releases](#ci-and-releases)
+
 A map of the code for people about to change it. For running an instance, read
 [SELF_HOSTING.md](SELF_HOSTING.md); for the phone apps, [MOBILE.md](MOBILE.md) and
 [APP_STORES.md](APP_STORES.md).
