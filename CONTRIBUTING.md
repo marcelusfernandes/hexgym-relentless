@@ -1,7 +1,22 @@
-# Contributing to openGym
+# Contributing to HexGym
 
-Thanks for taking a look. openGym is deliberately small and light on dependencies, and the aim is
-to keep it that way: easy to read, easy to self-host.
+Thanks for taking a look. HexGym is a fork of [openGym](https://github.com/DuarteSantos8/openGym)
+focused on a native iPhone and Apple Watch app that stays compatible with openGym.
+
+## Where to contribute
+
+- **HexGym:** contributions specific to the fork are welcome, including the native app, its
+  integration, tests and HexGym documentation. Open an issue or pull request in the
+  [HexGym repository](https://github.com/marcelusfernandes/hexgym-relentless).
+- **openGym first:** propose general features and fixes that can benefit openGym directly to
+  [openGym](https://github.com/DuarteSantos8/openGym). Accepted upstream changes can then reach
+  HexGym through upstream synchronization. In particular, propose changes to shared training
+  rules upstream; HexGym aims to preserve the same behavior. HexGym maintainers may consider
+  exceptions case by case.
+- **Security:** follow [SECURITY.md](SECURITY.md) for the appropriate reporting channel.
+
+The sections below are inherited openGym guidance and describe the upstream project and its
+contribution process. Use the routing above for HexGym-specific work.
 
 ## Project layout
 
@@ -76,7 +91,7 @@ project context for it. You're welcome to use whatever tools you like for a pull
 is the same either way: you understand the change, it's tested, and you can answer questions about
 it in review.
 
-## What CI does with your pull request
+## What upstream CI does with your pull request
 
 <p align="center">
 <picture>
@@ -96,7 +111,7 @@ just means nobody has pressed the button.
 Merge requests still open on the GitLab mirror are reviewed too and land on `main` here. New work
 should come as a GitHub pull request.
 
-## Good first issues
+## Good first issues in openGym
 
 - More starter plans
 - Exercise translations: any language in `catalogue/i18n/` with gaps, or a new one
@@ -105,7 +120,7 @@ should come as a GitHub pull request.
   `src/lib/progression.js`; the policy interface is already there
 - Accessibility passes on the workout and chart screens
 
-## Where to ask what
+## Where to ask about openGym
 
 | You have | Goes to |
 | --- | --- |
@@ -120,13 +135,13 @@ An answered question in Discussions is worth more than the same answer in a chat
 next person searching "passkey login fails behind my reverse proxy" finds it. If a Discord answer
 turns out to be worth keeping, it belongs in Discussions afterwards.
 
-## Reporting bugs
+## Reporting bugs to openGym
 
 Open an issue with what you did, what you expected, what happened, and your browser and OS. For
 login or passkey problems, include your `RP_ID` and `ORIGIN` (not the contents of `data/`); most
 login issues are an origin mismatch.
 
-## Contributor License Agreement
+## openGym Contributor License Agreement
 
 Before your first pull request is merged, you sign the [Contributor License Agreement](CLA.md) once,
 by commenting the sentence the CLA check asks for on your pull request. It covers all your past and
