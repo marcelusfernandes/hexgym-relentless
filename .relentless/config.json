@@ -34,10 +34,10 @@
     "rebase": true
   },
   "layers": {
-    "merge": true,
-    "review": true,
+    "merge": false,
+    "review": false,
     "qa": false,
-    "worktrees": true,
+    "worktrees": false,
     "decisions": false,
     "templates": false,
     "ci": false,
