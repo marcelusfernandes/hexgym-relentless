@@ -43,6 +43,7 @@ All settings live in `.env`; [`.env.example`](../.env.example) explains each one
 | [HTTP API](API.md) | You're touching routes; the OpenAPI spec is the source of truth |
 | [Roadmap](../ROADMAP.md) | You want to know what's planned and where your idea fits |
 | [Changelog](../CHANGELOG.md) | You want to know what changed in a release |
+| [Versioning](VERSIONING.md) | You want to know what a HexGym version number means, which openGym release it is based on, or which tag or version field to read |
 
 Design notes for specific features, kept next to the code they describe:
 
