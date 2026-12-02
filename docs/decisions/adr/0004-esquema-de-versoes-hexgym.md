@@ -1,6 +1,6 @@
 # ADR 0004 — Esquema de versões do HexGym e relação com o openGym
 
-- **Status:** proposed
+- **Status:** accepted
 - **Date:** 2026-12-02 (America/Sao_Paulo)
 - **Issue:** #55
 - **Human gate:** required (`human:pending` → `/decide`)
@@ -82,7 +82,8 @@ e a tabela funcionam como na opção 1.
   esquema futuro a começar acima dele.
 
 ## Decision
-_(pending: the decider answers on issue #55; `/decide` fills this section.)_
+Decided 2026-12-02 (new decision): option 1.
+
 
 ## Consequences
 Para qualquer opção:
