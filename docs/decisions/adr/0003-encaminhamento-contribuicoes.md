@@ -1,10 +1,10 @@
 # ADR 0003 — Encaminhamento de contribuições entre HexGym e openGym
 
-- **Status:** proposed
+- **Status:** accepted
 - **Date:** 2026-12-02 (America/Sao_Paulo)
 - **Issue:** #43
 - **Human gate:** required (`human:pending` → `/decide`)
-- **Decider:** _(filled when the human answers)_
+- **Decider:** Marcelus
 
 ## Context
 O CONTRIBUTING.md herdado fala em nome do openGym. O HexGym precisa dizer quais contribuições aceita e como encaminhar funcionalidades e correções gerais. O design já coloca o app nativo no escopo do fork, exige compatibilidade e propõe melhorias nas regras de treino ao openGym. A regra geral de encaminhamento ainda não foi decidida.
@@ -22,10 +22,11 @@ Aceitar propostas específicas e gerais no HexGym; mantenedores avaliam se encam
 - Cons: mais trabalho de triagem e maior risco de divergência ou de não encaminhar ao upstream.
 
 ## Decision
-_(filled when accepted)_
+Decided 2026-12-02 (new decision): option 1. Option 1: shared features and fixes go to openGym first; HexGym takes fork-specific work. Keeps the fork close to upstream and the triage load small.
+
 
 ## Consequences
-A preencher após a decisão. Atualizar o CONTRIBUTING.md e manter o canal de segurança conforme o ADR 0002.
+O CONTRIBUTING.md orienta mudanças gerais ao openGym e contribuições específicas ao HexGym. A sincronização traz mudanças aceitas pelo upstream; exceções são avaliadas pelos mantenedores. O canal de segurança continua conforme o ADR 0002.
 
 ## Evidence
 - `CONTRIBUTING.md`

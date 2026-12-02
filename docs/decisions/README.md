@@ -27,7 +27,7 @@ Two layers:
 Keep the bullet list below current when adding records.
 
 ### ADRs
-- [ADR 0003 — Encaminhamento de contribuições entre HexGym e openGym](adr/0003-encaminhamento-contribuicoes.md) — proposed
+- [ADR 0003 — Encaminhamento de contribuições entre HexGym e openGym](adr/0003-encaminhamento-contribuicoes.md) — accepted
 - [ADR 0001 — Self-hosting guide support levels](adr/0001-self-hosting-guide-support.md) — accepted
 - [ADR 0002 — Canal de reporte de vulnerabilidades do HexGym](adr/0002-hexgym-security-reporting.md) — proposed
 
