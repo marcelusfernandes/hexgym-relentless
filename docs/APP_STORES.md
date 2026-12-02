@@ -1,5 +1,16 @@
 # openGym in Google Play and the App Store
 
+**Contents**
+
+- [Requirements the builds meet](#requirements-the-builds-meet)
+- [Every release](#every-release)
+  - [Android](#android)
+  - [iPhone](#iphone)
+- [One-time setup (owner)](#one-time-setup-owner)
+  - [Google Play](#google-play)
+  - [App Store](#app-store)
+- [Licensing](#licensing)
+
 openGym ships to phones three ways, all from the same code and the same version number:
 
 | | Where | Who installs updates | Built where |
