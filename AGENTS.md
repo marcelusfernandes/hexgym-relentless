@@ -9,10 +9,6 @@ This repo uses the **Relentless** agent plugin. Do **not** vendor plugin `agents
 3. Native sub-issues via `create-issue.sh --parent N` / `add-sub-issue.sh`
 4. Implement → `state:review`. The human merges, and the issue moves to `state:done` once the PR is merged.
 
-## Enabled layers
-- merge: Pin approval to the SHA, then `merge-if-ready`. A `merge:auto` label has no effect while this layer is off.
-- review: Isolated reviewer subagent, then `apply-review-verdict`. Round 2 reads the latest verdict.
-- worktrees: One writer per worktree (`worktree-create`).
 
 ## Labels
 - Exactly one `state:*` (swap with `set-state.sh`)
@@ -34,7 +30,7 @@ This repo uses the **Relentless** agent plugin. Do **not** vendor plugin `agents
 | build | `(none)` |
 
 ## Harness
-Configured for: **both**
+Configured for: **codex**
 - Claude: `claude plugin install relentless@relentless --scope project -y`
 - Codex 0.165.x: user-level `codex plugin add relentless@relentless` (no project scope)
 
