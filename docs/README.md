@@ -20,6 +20,7 @@ to install.
 | Guide | Read it when |
 |---|---|
 | [Self-hosting](SELF_HOSTING.md) | You're setting up an instance. Start here: running it, passkeys and HTTPS, users, backups, updates, troubleshooting |
+| [HexGym support](SUPPORT.md) | You need help with a HexGym deployment or want to report a problem |
 | [HTTPS at home](SELF_HOSTING_HTTPS.md) | You want valid certificates on your LAN without exposing the server to the internet |
 | [On a Mac](SELF_HOSTING_MAC.md) | You want to run it on a Mac at home, with Colima instead of Docker Desktop and Tailscale for HTTPS |
 | [Kubernetes](SELF_HOSTING_KUBERNETES.md) | You run a cluster instead of Docker Compose |
@@ -87,6 +88,5 @@ the founder who answers `/decide`; PR titles become the squash commit on `develo
 
 ## Still stuck?
 
-Ask on the [Discord](https://discord.gg/e62jY6fwVb) or in
-[Discussions](https://github.com/DuarteSantos8/openGym/discussions). If something in these docs was
-wrong or missing, that's worth an issue too.
+See [HexGym support](SUPPORT.md) for where to ask about a deployment, what to include in a report,
+and when to contact openGym instead.
