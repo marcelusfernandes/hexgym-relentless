@@ -1,5 +1,34 @@
 # openGym on NixOS — Flake & NixOS Module
 
+Contents:
+
+- [1. Technical introduction](#1-technical-introduction)
+  - [What the flake provides](#what-the-flake-provides)
+  - [What the NixOS module does](#what-the-nixos-module-does)
+  - [Configuration flow](#configuration-flow)
+- [2. Repository layout](#2-repository-layout)
+- [3. Building and using the packages](#3-building-and-using-the-packages)
+- [4. Serving the app](#4-serving-the-app)
+  - [Caddy](#caddy)
+  - [nginx](#nginx)
+  - [Passkey constraint (read before choosing a hostname)](#passkey-constraint-read-before-choosing-a-hostname)
+- [5. Using the NixOS module](#5-using-the-nixos-module)
+  - [Add the flake as an input](#add-the-flake-as-an-input)
+  - [Minimal enable (works on `localhost`)](#minimal-enable-works-on-localhost)
+  - [A realistic production example](#a-realistic-production-example)
+  - [Extra environment variables](#extra-environment-variables)
+  - [What enabling the module creates](#what-enabling-the-module-creates)
+- [6. Module options reference](#6-module-options-reference)
+  - [Top-level options](#top-level-options)
+  - [`nginx.*` suboptions](#nginx-suboptions)
+  - [`media.*` suboptions](#media-suboptions)
+  - [`web.*` suboptions](#web-suboptions)
+  - [`mcp.*` suboptions](#mcp-suboptions)
+  - [Option → environment mapping](#option--environment-mapping)
+- [7. Data, backups and updates](#7-data-backups-and-updates)
+- [8. Troubleshooting](#8-troubleshooting)
+- [See also](#see-also)
+
 openGym can run natively on NixOS through its **Nix flake** and **NixOS module** — no Docker, no
 `docker compose`. The flake builds every openGym component (frontend with the exercise media, API,
 MCP server) as reproducible Nix packages; the module declares the whole stack as systemd services
