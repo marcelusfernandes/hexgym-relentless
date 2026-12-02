@@ -1,5 +1,24 @@
 # The phone app (Android and iOS)
 
+**Contents**
+
+- [Getting the app](#getting-the-app)
+- [How the phone app works](#how-the-phone-app-works)
+  - [Connecting the app to your own server](#connecting-the-app-to-your-own-server)
+  - [A server behind Cloudflare Access](#a-server-behind-cloudflare-access)
+  - [Connection states](#connection-states)
+  - [Photos and videos of your own exercises](#photos-and-videos-of-your-own-exercises)
+  - [Health Connect (Android)](#health-connect-android)
+  - [Animation quality and the animation packs (store apps)](#animation-quality-and-the-animation-packs-store-apps)
+  - [Gym reminder (#614)](#gym-reminder-614)
+- [Prerequisites](#prerequisites)
+- [Build & run](#build--run)
+- [App icons & splash screens](#app-icons--splash-screens)
+- [Distributing your own build](#distributing-your-own-build)
+  - [Android: sideload the APK](#android-sideload-the-apk)
+  - [iPhone: build it yourself](#iphone-build-it-yourself)
+  - [Release notes for maintainers](#release-notes-for-maintainers)
+
 **Just want the app?** See [getting the app](#getting-the-app): the App Store (and the public
 TestFlight beta) on an iPhone, the APK on Android. Then read
 [how the phone app works](#how-the-phone-app-works) and
