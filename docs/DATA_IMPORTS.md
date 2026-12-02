@@ -1,5 +1,15 @@
 # Importing and exporting data
 
+## Contents
+
+- [Workout history from another app](#workout-history-from-another-app)
+- [Hevy, directly](#hevy-directly)
+- [Body weight from Apple Health](#body-weight-from-apple-health)
+- [Sharing a plan](#sharing-a-plan)
+- [Backups](#backups)
+- [Your own CSV](#your-own-csv)
+- [For developers](#for-developers)
+
 Everything here lives in the app under **Settings → Data & backup**, except plan sharing, which is on the
 **Plan** screen.
 
