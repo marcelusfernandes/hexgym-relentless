@@ -1,5 +1,28 @@
 # The AI Coach
 
+**Contents**
+
+- [Two kinds of provider](#two-kinds-of-provider)
+- [Turning it on](#turning-it-on)
+  - [From zero to a working Coach (self-hosted)](#from-zero-to-a-working-coach-self-hosted)
+  - [Where people find it](#where-people-find-it)
+  - [With an API key (Anthropic, OpenAI, Gemini, compatible)](#with-an-api-key-anthropic-openai-gemini-compatible)
+  - [With a runtime in the container (Claude Agent SDK, Codex CLI)](#with-a-runtime-in-the-container-claude-agent-sdk-codex-cli)
+  - [A debrief of one workout](#a-debrief-of-one-workout)
+  - [Comparing with others on the instance](#comparing-with-others-on-the-instance)
+- [Whose account pays](#whose-account-pays)
+- [What actually leaves your server](#what-actually-leaves-your-server)
+  - [Asking before it goes](#asking-before-it-goes)
+- [Bodyweight and per-side work](#bodyweight-and-per-side-work)
+- [What comes back, and what it is allowed to do](#what-comes-back-and-what-it-is-allowed-to-do)
+- [Isolation](#isolation)
+- [You only carry the AI runtime if you ask for it](#you-only-carry-the-ai-runtime-if-you-ask-for-it)
+- [What the model is allowed to do](#what-the-model-is-allowed-to-do)
+- [Where a credential lives](#where-a-credential-lives)
+- [On the phone](#on-the-phone)
+- [Off is really off](#off-is-really-off)
+- [Health](#health)
+
 An optional AI that **designs** a training plan and **revises it from what you actually log**,
 running on your own server under your own provider account, off until an admin turns it on.
 
